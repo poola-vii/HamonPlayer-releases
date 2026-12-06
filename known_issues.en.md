@@ -1,6 +1,6 @@
 # Known issues
 
-These are the known issues in HamonPlayer 1.0.7 (public beta), and the environments where it has been tested. Issues with the PC version come first, and issues with the phone version (Android) are under "Phone version (Android)" near the end.
+These are the known issues in HamonPlayer 1.0.12 (public beta), and the environments where it has been tested. Issues with the PC version come first, and issues with the phone version (Android) are under "Phone version (Android)" near the end.
 
 If you notice anything, let us know through the [support contact](https://poola-vii.github.io/hamonplayer/support.en.html). We'll add what we learn to this page.
 
